@@ -50,7 +50,7 @@ npx skills use agentic-framework-skills/AHSE
 - `<user prompt>` / `<callback>` — OSMv6 routes, executes, and self-heals the request pipeline on each event. *(OSMv6)*
 - `WHAT <concept> on <infra> <tier>` then `INIT` — describe product + infrastructure + tier, then synthesize blueprint. *(ABSEv1)*
 - `WHAT <product concept>` then `INIT` — author RFC 2119 normative specs across 11 dedicated folders; recommends dedicated git repo. *(SPECv1)*
-- `AUDIT [scope]` then `INIT` — redact-inventory and classify every credential, isolate `.credentials/`, scaffold `.env.*.template` files, and wire secret creation into CI with a health-gate integrity check. *(SECv1)*
+- `AUDIT [scope]` then `INIT` — run a redacted inventory and classify every credential, isolate `.credentials/`, scaffold `.env.*.template` files, and wire secret creation into CI with a health-gate integrity check. *(SECv1)*
 
 ## License
 
