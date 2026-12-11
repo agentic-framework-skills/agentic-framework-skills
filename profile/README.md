@@ -43,7 +43,55 @@ npx skills use agentic-framework-skills/AHSE
 | **[SECv1](https://github.com/agentic-framework-skills/SECv1)** | Domain Engine | Infrastructure-Agnostic Secret Management Engine (zero-exposure, RFC 2119 normative) | Redacted credential inventory and four-axis classification (origin × environment × owner × lifetime), isolated `.credentials/` store with `export NAME=$(sed\|cat ...)` extraction, redacted `.env.*.template` scaffolds, and CI-wired provisioning with a secret-management integrity check in the health gate. Production secrets are created by CI, never from a dev environment. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: ZERO_EXPOSURE_VIOLATION` |
 | **[RSIv1](https://github.com/agentic-framework-skills/RSIv1)** | Domain Engine | Recursive Self-Improvement Engine (verifier-gated, RFC 2119 normative) | Model-, tech-, and modality-agnostic RSI research program: frozen falsifiable protocol, generate→verify→adapt→merge→gate loop with rollback for text/image/video/audio/3D, two-repo scaffold with CI-built paper, and DOI/identity placeholders rendered from Actions secrets (no hardcoded PII). | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: GATE_COLLAPSE` |
 
-**Categories:** **Synthesis Engine** — `WHAT → INIT` staged pipeline producing a complete product. **Domain Engine** — same synthesis architecture (dual-mode, `STAGE-100 → 700`, terminal code) applied to a domain artifact: specifications, secret governance, or research programs. **Runtime Engine** — continuous control plane with no `INIT` pipeline. **Ruleset** — always-applied rules, no pipeline.
+## Skill categories explained
+
+Every skill in this organization is one of four categories. The category describes the skill's
+*architecture* — how it runs — while its title describes its *domain* — what it is about.
+
+### Synthesis Engine
+
+A `WHAT <sentence>` → `INIT` pipeline that synthesizes a **complete product** autonomously:
+interactive specification first, then zero-interactivity execution through `STAGE-100 → STAGE-700`,
+terminating in `STAGE-999: SUCCESS_DELIVERY` or a domain-specific `BURNOUT-000`. The deliverable is
+a finished artifact (deployed web app, PWA, hardware/software blueprint) built against a declared
+infrastructure and its constraints (e.g. a cloud free tier).
+
+Members: **AESEv2** (Astro + Cloudflare apps), **AQCESEv1** (QCObjects PWAs on Cloudflare edge),
+**AHSE** (hardware/software products), **ABSEv1** (blueprints for any declared infrastructure).
+
+### Domain Engine
+
+The **same synthesis architecture** — dual-mode operation, staged pipeline, terminal codes,
+RFC 2119 normative output — applied to a **domain artifact** instead of a product. The title names
+the domain (Specification, Secret Management, Recursive Self-Improvement) rather than the method,
+but the way of working is identical: specify interactively, execute autonomously, deliver a complete
+artifact set, never claim unverified success.
+
+Members: **SPECv1** (synthesizes RFC 2119 product specifications), **SECv1** (synthesizes a classified,
+CI-wired secret-management remediation), **RSIv1** (synthesizes a verifier-gated RSI research program:
+frozen protocol + two repositories + executed-or-pending results ledger).
+
+### Runtime Engine
+
+Not a pipeline at all: a **continuous control plane** that runs indefinitely, routing and healing
+events as they arrive. There is no `WHAT → INIT` synthesis moment and no terminal code — the engine
+*is* the running system.
+
+Members: **OSMv6** (account-contained orchestrator: waterfall routing, async healing, reinforcement).
+
+### Ruleset
+
+An **always-applied rule set** with no pipeline, no stages, and no terminal code. It constrains how
+work happens in a repository rather than producing a deliverable itself.
+
+Members: **GHW** (Git workflow: topic branches, no rebase, SemVer tags, "sync git" semantics).
+
+### How to choose
+
+- You have one sentence and want a finished product → **Synthesis Engine**.
+- You want specs, governance, or a research program synthesized for you → **Domain Engine**.
+- You need something that runs continuously and reacts to events → **Runtime Engine**.
+- You need repository-wide working rules enforced on every generation → **Ruleset**.
 
 ## Trigger patterns
 
