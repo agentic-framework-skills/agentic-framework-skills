@@ -24,6 +24,7 @@ npx skills add agentic-framework-skills/ABSEv1
 npx skills add agentic-framework-skills/SPECv1
 npx skills add agentic-framework-skills/SECv1
 npx skills add agentic-framework-skills/RSIv1
+npx skills add agentic-framework-skills/SKILLv1
 
 # Use a skill without installing it
 npx skills use agentic-framework-skills/AHSE
@@ -42,6 +43,7 @@ npx skills use agentic-framework-skills/AHSE
 | **[SPECv1](https://github.com/agentic-framework-skills/SPECv1)** | Domain Engine | Software Product Specification Engine (RFC 2119 normative authoring) | Complete product specs across 11 dedicated folders (vision, PRD, architecture, ADRs, FRs/NFRs, schemas, SDLC, conventions, housekeeping, script helpers, implementation plan) with embedded RFC 2119 key words. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: TIER_CONSTRAINT_VIOLATION` |
 | **[SECv1](https://github.com/agentic-framework-skills/SECv1)** | Domain Engine | Infrastructure-Agnostic Secret Management Engine (zero-exposure, RFC 2119 normative) | Redacted credential inventory and four-axis classification (origin × environment × owner × lifetime), isolated `.credentials/` store with `export NAME=$(sed\|cat ...)` extraction, redacted `.env.*.template` scaffolds, and CI-wired provisioning with a secret-management integrity check in the health gate. Production secrets are created by CI, never from a dev environment. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: ZERO_EXPOSURE_VIOLATION` |
 | **[RSIv1](https://github.com/agentic-framework-skills/RSIv1)** | Domain Engine | Recursive Self-Improvement Engine (verifier-gated, RFC 2119 normative) | Model-, tech-, and modality-agnostic RSI research program: frozen falsifiable protocol, generate→verify→adapt→merge→gate loop with rollback for text/image/video/audio/3D, two-repo scaffold with CI-built paper, and DOI/identity placeholders rendered from Actions secrets (no hardcoded PII). | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: GATE_COLLAPSE` |
+| **[SKILLv1](https://github.com/agentic-framework-skills/SKILLv1)** | Domain Engine | Meta-Skill for Authoring Agentic-Framework-Skills (RFC 2119 normative) | Teaches agents to create skills exactly as this org does: category-first design, canonical anatomy, source-of-truth refresh and `@latest` resolution at `INIT`, verification gauntlet (build/runtime/install-hash), publication by PR + SemVer tag, and both-copy profile synchronization. Also audits and evolves existing skills. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: INTENT_DRIFT` |
 
 ## Skill categories explained
 
@@ -69,7 +71,8 @@ artifact set, never claim unverified success.
 
 Members: **SPECv1** (synthesizes RFC 2119 product specifications), **SECv1** (synthesizes a classified,
 CI-wired secret-management remediation), **RSIv1** (synthesizes a verifier-gated RSI research program:
-frozen protocol + two repositories + executed-or-pending results ledger).
+frozen protocol + two repositories + executed-or-pending results ledger), **SKILLv1** (synthesizes new
+organization skills themselves — the meta-skill this category description was formalized by).
 
 ### Runtime Engine
 
@@ -104,6 +107,7 @@ Members: **GHW** (Git workflow: topic branches, no rebase, SemVer tags, "sync gi
 - `WHAT <product concept>` then `INIT` — author RFC 2119 normative specs across 11 dedicated folders; recommends dedicated git repo. *(SPECv1)*
 - `AUDIT [scope]` then `INIT` — run a redacted inventory and classify every credential, isolate `.credentials/`, scaffold `.env.*.template` files, and wire secret creation into CI with a health-gate integrity check. *(SECv1)*
 - `WHAT <sentence>` then `INIT` (optional `RUN <arm>`) — scaffold a verifier-gated recursive self-improvement program for any generative modality; empirics executed from run logs or honestly pending, never fabricated. *(RSIv1)*
+- `WHAT <sentence>` then `INIT` (optional `AUDIT` / `EVOLVE`) — create, audit, or evolve an organization skill itself: category-first design, canonical anatomy, source refresh, gauntlet verification, publication, and profile sync. *(SKILLv1)*
 
 ## License
 
