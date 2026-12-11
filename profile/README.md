@@ -23,6 +23,7 @@ npx skills add agentic-framework-skills/OSMv6
 npx skills add agentic-framework-skills/ABSEv1
 npx skills add agentic-framework-skills/SPECv1
 npx skills add agentic-framework-skills/SECv1
+npx skills add agentic-framework-skills/RSIv1
 
 # Use a skill without installing it
 npx skills use agentic-framework-skills/AHSE
@@ -40,6 +41,7 @@ npx skills use agentic-framework-skills/AHSE
 | **[ABSEv1](https://github.com/agentic-framework-skills/ABSEv1)** | Autonomous Blueprint Synthesis Engine (AESE methodology, architecture-agnostic) | Complete application blueprint for any user-declared infrastructure (cloud, edge, containers, bare-metal) with 5W2H, tier-bound Lean validation, and IaC. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: TIER_CONSTRAINT_VIOLATION` |
 | **[SPECv1](https://github.com/agentic-framework-skills/SPECv1)** | Software Product Specification Engine (RFC 2119 normative authoring) | Complete product specs across 11 dedicated folders (vision, PRD, architecture, ADRs, FRs/NFRs, schemas, SDLC, conventions, housekeeping, script helpers, implementation plan) with embedded RFC 2119 key words. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: TIER_CONSTRAINT_VIOLATION` |
 | **[SECv1](https://github.com/agentic-framework-skills/SECv1)** | Infrastructure-Agnostic Secret Management Engine (zero-exposure, RFC 2119 normative) | Redacted credential inventory and four-axis classification (origin × environment × owner × lifetime), isolated `.credentials/` store with `export NAME=$(sed\|cat ...)` extraction, redacted `.env.*.template` scaffolds, and CI-wired provisioning with a secret-management integrity check in the health gate. Production secrets are created by CI, never from a dev environment. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: ZERO_EXPOSURE_VIOLATION` |
+| **[RSIv1](https://github.com/agentic-framework-skills/RSIv1)** | Recursive Self-Improvement Engine (verifier-gated, RFC 2119 normative) | Model-, tech-, and modality-agnostic RSI research program: frozen falsifiable protocol, generate→verify→adapt→merge→gate loop with rollback for text/image/video/audio/3D, two-repo scaffold with CI-built paper, and DOI/identity placeholders rendered from Actions secrets (no hardcoded PII). | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: GATE_COLLAPSE` |
 
 ## Trigger patterns
 
@@ -51,6 +53,7 @@ npx skills use agentic-framework-skills/AHSE
 - `WHAT <concept> on <infra> <tier>` then `INIT` — describe product + infrastructure + tier, then synthesize blueprint. *(ABSEv1)*
 - `WHAT <product concept>` then `INIT` — author RFC 2119 normative specs across 11 dedicated folders; recommends dedicated git repo. *(SPECv1)*
 - `AUDIT [scope]` then `INIT` — run a redacted inventory and classify every credential, isolate `.credentials/`, scaffold `.env.*.template` files, and wire secret creation into CI with a health-gate integrity check. *(SECv1)*
+- `WHAT <sentence>` then `INIT` (optional `RUN <arm>`) — scaffold a verifier-gated recursive self-improvement program for any generative modality; empirics executed from run logs or honestly pending, never fabricated. *(RSIv1)*
 
 ## License
 
