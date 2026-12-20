@@ -8,6 +8,9 @@ orchestrated request pipelines — emitted as structured output.
 Skills are system prompts loadable by any agent via the [`skills`](https://github.com/vercel-labs/skills)
 CLI (`npx skills`).
 
+**Website:** [agentic-framework-skills.github.io](https://agentic-framework-skills.github.io/) —
+browse all skills by category, with per-skill install commands.
+
 ## Get started
 
 ```bash
