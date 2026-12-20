@@ -27,6 +27,9 @@ npx skills add agentic-framework-skills/RSIv1
 npx skills add agentic-framework-skills/SKILLv1
 npx skills add agentic-framework-skills/TASEv1
 npx skills add agentic-framework-skills/PDBEv1
+npx skills add agentic-framework-skills/EVEv1
+npx skills add agentic-framework-skills/CFEv1
+npx skills add agentic-framework-skills/SBEv1
 
 # Use a skill without installing it
 npx skills use agentic-framework-skills/AHSE
@@ -48,6 +51,9 @@ npx skills use agentic-framework-skills/AHSE
 | **[SKILLv1](https://github.com/agentic-framework-skills/SKILLv1)** | Domain Engine | Meta-Skill for Authoring Agentic-Framework-Skills (RFC 2119 normative) | Teaches agents to create skills exactly as this org does: category-first design, canonical anatomy, source-of-truth refresh and `@latest` resolution at `INIT`, verification gauntlet (build/runtime/install-hash), publication by PR + SemVer tag, and both-copy profile synchronization. Also audits and evolves existing skills. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: INTENT_DRIFT` |
 | **[TASEv1](https://github.com/agentic-framework-skills/TASEv1)** | Synthesis Engine | Autonomous TC39 API Synthesis Engine (RFC 2119 normative) | Complete serverless API from one sentence, built on TC39 Stage 3 decorators: pure-logic handlers, composable CORS/auth/rate-limit/AJV/OpenAPI contracts, metadata-driven docs, user-declared runtime (suggested catalog plus probe-accepted unlisted targets such as Supabase), custom rule decorators with a defer-to-event bridge. `AUDIT` and incremental `REFACTOR` modes serve existing APIs. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: DECORATOR_RUNTIME_UNSUPPORTED` |
 | **[PDBEv1](https://github.com/agentic-framework-skills/PDBEv1)** | Synthesis Engine | Autonomous Postgres Database Event Engine (RFC 2119 normative) | Durable event orchestration inside PostgreSQL from one sentence: single-flight advisory-locked loop, deduplicated signal emission, explicit state machine with prerequisite-gated (blocked) dispatch, `SKIP LOCKED` competing workers, sync/async dispatch, data-driven per-kind configs, exponential-backoff retries, stale-lease reaping, dead-letter + retention. `AUDIT`/`REFACTOR` modes serve existing cron/queue setups. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: QUEUE_SAFETY_FAILURE` |
+| **[EVEv1](https://github.com/agentic-framework-skills/EVEv1)** | Synthesis Engine | Autonomous Event Engine (infrastructure-agnostic, RFC 2119 normative) | The PDBEv1 pattern generalized to any declared store/platform: singleton orchestrator, deduplicated signals, prerequisite-gated state machine, atomic-claim competing workers (probe-proven per store), bounded retries/reaper/DLQ. `AUDIT`/`REFACTOR` modes serve existing automation. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: QUEUE_SAFETY_FAILURE` |
+| **[CFEv1](https://github.com/agentic-framework-skills/CFEv1)** | Synthesis Engine | Autonomous Cloudflare Event Engine — Free Tier (RFC 2119 normative) | The event-engine pattern on Workers + D1 within Free Tier envelopes: one Cron Trigger demultiplexed in `scheduled()`, D1 lease-CAS single-flight, conditional-UPDATE claims, prerequisite gating, HMAC callbacks, CI-provisioned secrets. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: QUEUE_SAFETY_FAILURE` |
+| **[SBEv1](https://github.com/agentic-framework-skills/SBEv1)** | Synthesis Engine | Autonomous Supabase Event Engine — Free Tier (RFC 2119 normative) | The event-engine pattern on Supabase Postgres within Free Tier envelopes: `pg_cron` orchestrator + per-kind executioners, `SKIP LOCKED` claims, `pg_net` Edge-Function dispatch with Vault secrets, pause/resume-safe catch-up, Queues (pgmq) variant. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: QUEUE_SAFETY_FAILURE` |
 
 ## Skill categories explained
 
@@ -65,7 +71,9 @@ infrastructure and its constraints (e.g. a cloud free tier).
 Members: **AESEv2** (Astro + Cloudflare apps), **AQCESEv1** (QCObjects PWAs on Cloudflare edge),
 **AHSE** (hardware/software products), **ABSEv1** (blueprints for any declared infrastructure),
 **TASEv1** (serverless APIs built on TC39 Stage 3 decorators),
-**PDBEv1** (durable database event engines: orchestrator loop + queue + competing workers).
+**PDBEv1** (durable Postgres event engines: orchestrator loop + queue + competing workers),
+**EVEv1** (the infra-agnostic form: any declared store), **CFEv1** (Cloudflare Workers + D1 Free Tier form),
+**SBEv1** (Supabase Free Tier form).
 
 ### Domain Engine
 
@@ -116,6 +124,9 @@ Members: **GHW** (Git workflow: topic branches, no rebase, SemVer tags, "sync gi
 - `WHAT <sentence>` then `INIT` (optional `AUDIT` / `EVOLVE`) — create, audit, or evolve an organization skill itself: category-first design, canonical anatomy, source refresh, gauntlet verification, publication, and profile sync. *(SKILLv1)*
 - `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build a serverless API on TC39 Stage 3 decorators, or incrementally refactor an existing API onto the pattern behind parity tests. *(TASEv1)*
 - `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build a durable Postgres event engine (single-flight loop, deduplicated queue, competing workers, DLQ), or refactor existing cron/polling automation onto it kind by kind. *(PDBEv1)*
+- `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build the same event engine on any declared store (infra-agnostic ports, probe-proven claims). *(EVEv1)*
+- `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build the event engine on Cloudflare Workers + D1 within Free Tier envelopes (one cron trigger, lease-CAS, conditional-update claims). *(CFEv1)*
+- `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build the event engine on Supabase within Free Tier envelopes (pg_cron, pg_net, Vault, pause/resume-safe). *(SBEv1)*
 
 ## License
 
