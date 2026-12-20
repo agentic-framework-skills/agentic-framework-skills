@@ -25,6 +25,7 @@ npx skills add agentic-framework-skills/SPECv1
 npx skills add agentic-framework-skills/SECv1
 npx skills add agentic-framework-skills/RSIv1
 npx skills add agentic-framework-skills/SKILLv1
+npx skills add agentic-framework-skills/TASEv1
 
 # Use a skill without installing it
 npx skills use agentic-framework-skills/AHSE
@@ -44,6 +45,7 @@ npx skills use agentic-framework-skills/AHSE
 | **[SECv1](https://github.com/agentic-framework-skills/SECv1)** | Domain Engine | Infrastructure-Agnostic Secret Management Engine (zero-exposure, RFC 2119 normative) | Redacted credential inventory and four-axis classification (origin × environment × owner × lifetime), isolated `.credentials/` store with `export NAME=$(sed\|cat ...)` extraction, redacted `.env.*.template` scaffolds, and CI-wired provisioning with a secret-management integrity check in the health gate. Production secrets are created by CI, never from a dev environment. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: ZERO_EXPOSURE_VIOLATION` |
 | **[RSIv1](https://github.com/agentic-framework-skills/RSIv1)** | Domain Engine | Recursive Self-Improvement Engine (verifier-gated, RFC 2119 normative) | Model-, tech-, and modality-agnostic RSI research program: frozen falsifiable protocol, generate→verify→adapt→merge→gate loop with rollback for text/image/video/audio/3D, two-repo scaffold with CI-built paper, and DOI/identity placeholders rendered from Actions secrets (no hardcoded PII). | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: GATE_COLLAPSE` |
 | **[SKILLv1](https://github.com/agentic-framework-skills/SKILLv1)** | Domain Engine | Meta-Skill for Authoring Agentic-Framework-Skills (RFC 2119 normative) | Teaches agents to create skills exactly as this org does: category-first design, canonical anatomy, source-of-truth refresh and `@latest` resolution at `INIT`, verification gauntlet (build/runtime/install-hash), publication by PR + SemVer tag, and both-copy profile synchronization. Also audits and evolves existing skills. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: INTENT_DRIFT` |
+| **[TASEv1](https://github.com/agentic-framework-skills/TASEv1)** | Synthesis Engine | Autonomous TC39 API Synthesis Engine (RFC 2119 normative) | Complete serverless API from one sentence, built on TC39 Stage 3 decorators: pure-logic handlers, composable CORS/auth/rate-limit/AJV/OpenAPI contracts, metadata-driven docs, probed toolchain per runtime. `AUDIT` and incremental `REFACTOR` modes serve existing APIs. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: DECORATOR_RUNTIME_UNSUPPORTED` |
 
 ## Skill categories explained
 
@@ -59,7 +61,8 @@ a finished artifact (deployed web app, PWA, hardware/software blueprint) built a
 infrastructure and its constraints (e.g. a cloud free tier).
 
 Members: **AESEv2** (Astro + Cloudflare apps), **AQCESEv1** (QCObjects PWAs on Cloudflare edge),
-**AHSE** (hardware/software products), **ABSEv1** (blueprints for any declared infrastructure).
+**AHSE** (hardware/software products), **ABSEv1** (blueprints for any declared infrastructure),
+**TASEv1** (serverless APIs built on TC39 Stage 3 decorators).
 
 ### Domain Engine
 
@@ -108,6 +111,7 @@ Members: **GHW** (Git workflow: topic branches, no rebase, SemVer tags, "sync gi
 - `AUDIT [scope]` then `INIT` — run a redacted inventory and classify every credential, isolate `.credentials/`, scaffold `.env.*.template` files, and wire secret creation into CI with a health-gate integrity check. *(SECv1)*
 - `WHAT <sentence>` then `INIT` (optional `RUN <arm>`) — scaffold a verifier-gated recursive self-improvement program for any generative modality; empirics executed from run logs or honestly pending, never fabricated. *(RSIv1)*
 - `WHAT <sentence>` then `INIT` (optional `AUDIT` / `EVOLVE`) — create, audit, or evolve an organization skill itself: category-first design, canonical anatomy, source refresh, gauntlet verification, publication, and profile sync. *(SKILLv1)*
+- `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build a serverless API on TC39 Stage 3 decorators, or incrementally refactor an existing API onto the pattern behind parity tests. *(TASEv1)*
 
 ## License
 
