@@ -26,6 +26,7 @@ npx skills add agentic-framework-skills/SECv1
 npx skills add agentic-framework-skills/RSIv1
 npx skills add agentic-framework-skills/SKILLv1
 npx skills add agentic-framework-skills/TASEv1
+npx skills add agentic-framework-skills/DBEv1
 
 # Use a skill without installing it
 npx skills use agentic-framework-skills/AHSE
@@ -46,6 +47,7 @@ npx skills use agentic-framework-skills/AHSE
 | **[RSIv1](https://github.com/agentic-framework-skills/RSIv1)** | Domain Engine | Recursive Self-Improvement Engine (verifier-gated, RFC 2119 normative) | Model-, tech-, and modality-agnostic RSI research program: frozen falsifiable protocol, generate→verify→adapt→merge→gate loop with rollback for text/image/video/audio/3D, two-repo scaffold with CI-built paper, and DOI/identity placeholders rendered from Actions secrets (no hardcoded PII). | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: GATE_COLLAPSE` |
 | **[SKILLv1](https://github.com/agentic-framework-skills/SKILLv1)** | Domain Engine | Meta-Skill for Authoring Agentic-Framework-Skills (RFC 2119 normative) | Teaches agents to create skills exactly as this org does: category-first design, canonical anatomy, source-of-truth refresh and `@latest` resolution at `INIT`, verification gauntlet (build/runtime/install-hash), publication by PR + SemVer tag, and both-copy profile synchronization. Also audits and evolves existing skills. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: INTENT_DRIFT` |
 | **[TASEv1](https://github.com/agentic-framework-skills/TASEv1)** | Synthesis Engine | Autonomous TC39 API Synthesis Engine (RFC 2119 normative) | Complete serverless API from one sentence, built on TC39 Stage 3 decorators: pure-logic handlers, composable CORS/auth/rate-limit/AJV/OpenAPI contracts, metadata-driven docs, user-declared runtime (suggested catalog plus probe-accepted unlisted targets such as Supabase). `AUDIT` and incremental `REFACTOR` modes serve existing APIs. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: DECORATOR_RUNTIME_UNSUPPORTED` |
+| **[DBEv1](https://github.com/agentic-framework-skills/DBEv1)** | Synthesis Engine | Autonomous Database Event Engine (RFC 2119 normative) | Durable event orchestration inside PostgreSQL from one sentence: single-flight advisory-locked loop, deduplicated signal emission, explicit state machine, `SKIP LOCKED` competing workers, sync/async dispatch, exponential-backoff retries, stale-lease reaping, dead-letter + retention. `AUDIT`/`REFACTOR` modes serve existing cron/queue setups. | `STAGE-999: SUCCESS_DELIVERY` / `BURNOUT-000: QUEUE_SAFETY_FAILURE` |
 
 ## Skill categories explained
 
@@ -62,7 +64,8 @@ infrastructure and its constraints (e.g. a cloud free tier).
 
 Members: **AESEv2** (Astro + Cloudflare apps), **AQCESEv1** (QCObjects PWAs on Cloudflare edge),
 **AHSE** (hardware/software products), **ABSEv1** (blueprints for any declared infrastructure),
-**TASEv1** (serverless APIs built on TC39 Stage 3 decorators).
+**TASEv1** (serverless APIs built on TC39 Stage 3 decorators),
+**DBEv1** (durable database event engines: orchestrator loop + queue + competing workers).
 
 ### Domain Engine
 
@@ -112,6 +115,7 @@ Members: **GHW** (Git workflow: topic branches, no rebase, SemVer tags, "sync gi
 - `WHAT <sentence>` then `INIT` (optional `RUN <arm>`) — scaffold a verifier-gated recursive self-improvement program for any generative modality; empirics executed from run logs or honestly pending, never fabricated. *(RSIv1)*
 - `WHAT <sentence>` then `INIT` (optional `AUDIT` / `EVOLVE`) — create, audit, or evolve an organization skill itself: category-first design, canonical anatomy, source refresh, gauntlet verification, publication, and profile sync. *(SKILLv1)*
 - `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build a serverless API on TC39 Stage 3 decorators, or incrementally refactor an existing API onto the pattern behind parity tests. *(TASEv1)*
+- `WHAT <sentence>` then `INIT` (optional `AUDIT` / `REFACTOR`) — build a durable Postgres event engine (single-flight loop, deduplicated queue, competing workers, DLQ), or refactor existing cron/polling automation onto it kind by kind. *(DBEv1)*
 
 ## License
 
